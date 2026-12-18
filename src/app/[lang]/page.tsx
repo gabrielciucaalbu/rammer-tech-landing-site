@@ -43,9 +43,16 @@ export default async function Home({ params }: Props) {
     <>
       <HeroSection
         title={dict.meta.homeH1}
+        titleHighlight={dict.hero.h1Highlight}
         subtitle={dict.hero.subtitle}
         cta={dict.hero.cta}
         ctaSecondary={dict.hero.ctaSecondary}
+        tickerItems={[
+          ...dict.servicesPreview.items.map((item) => item.title),
+          `25+ ${dict.trustBar.projects}`,
+          `5+ ${dict.trustBar.experience}`,
+          `15+ ${dict.trustBar.clients}`,
+        ]}
         lang={lang}
       />
 
